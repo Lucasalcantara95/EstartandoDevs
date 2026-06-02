@@ -1,0 +1,14 @@
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\bin\Debug\net10.0\PrimeiroProjetoConsole.exe
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\bin\Debug\net10.0\PrimeiroProjetoConsole.deps.json
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\bin\Debug\net10.0\PrimeiroProjetoConsole.runtimeconfig.json
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\bin\Debug\net10.0\PrimeiroProjetoConsole.dll
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\bin\Debug\net10.0\PrimeiroProjetoConsole.pdb
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\PrimeiroProjetoConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\PrimeiroProjetoConsole.AssemblyInfoInputs.cache
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\PrimeiroProjetoConsole.AssemblyInfo.cs
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\PrimeiroProjetoConsole.csproj.CoreCompileInputs.cache
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\PrimeiroProjetoConsole.dll
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\refint\PrimeiroProjetoConsole.dll
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\PrimeiroProjetoConsole.pdb
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\PrimeiroProjetoConsole.genruntimeconfig.cache
+C:\Users\Cyber Luck\Projetos .NET\EstartandoDevGit\PrimeiroProjetoConsole\obj\Debug\net10.0\ref\PrimeiroProjetoConsole.dll
